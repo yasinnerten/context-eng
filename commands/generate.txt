@@ -1,0 +1,65 @@
+# Code Generation Commands
+
+## New Features
+"Generate a new [component/module/class] named [name] that [functionality description]"
+"Create a [service/controller/model] for [feature] with [methods/endpoints]"
+"Scaffold CRUD operations for [entity]"
+
+## File Creation
+"Create a new file [filename] with [structure/template]"
+"Generate boilerplate for [type of file]"
+"Create a new [React component/Vue component/Class] following our structure.md conventions"
+
+## Tests
+"Generate unit tests for [file/function] covering [scenarios]"
+"Create integration tests for [feature]"
+"Add test cases for edge cases in [function]"
+
+## Documentation
+"Add JSDoc/docstring comments to [file/function]"
+"Generate API documentation for [endpoints]"
+"Create README section for [feature]"
+
+## Configuration
+"Generate [webpack/vite/tsconfig] configuration for [requirements]"
+"Create environment variables template"
+"Set up [linter/formatter] configuration"
+
+## Database
+"Generate migration for [schema change]"
+"Create seed data for [entity]"
+"Generate ORM models for [database tables]"
+
+## Utilities
+"Create a utility function to [purpose]"
+"Generate helper for [common operation]"
+"Create custom hook/composable for [feature]"
+
+---
+
+## Example Usage
+
+### For a REST API:
+"Generate a new controller named UserController with endpoints for:
+- GET /users (list all)
+- GET /users/:id (get one)
+- POST /users (create)
+- PUT /users/:id (update)
+- DELETE /users/:id (delete)
+Follow the structure and rules in .context/"
+
+### For a UI Component:
+"Create a reusable Button component with props for:
+- variant (primary, secondary, danger)
+- size (small, medium, large)
+- disabled state
+- onClick handler
+Include TypeScript types and follow our naming conventions"
+
+### For Tests:
+"Generate unit tests for the calculateDiscount function covering:
+- Valid discount calculation
+- Edge case: 0% discount
+- Edge case: 100% discount
+- Error: Invalid input
+- Error: Negative values"

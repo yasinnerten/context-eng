@@ -1,0 +1,78 @@
+# Code Execution & Refactoring Commands
+
+## Refactoring
+"Refactor [function/class] to use [pattern/approach]"
+"Extract [code block] into a separate [function/module]"
+"Split [large file] into smaller modules based on responsibility"
+"Simplify [complex function] by reducing nesting"
+"Remove code duplication between [file1] and [file2]"
+
+## Optimization
+"Optimize [function] for better performance"
+"Reduce memory usage in [component/function]"
+"Implement caching for [expensive operation]"
+"Add lazy loading to [feature]"
+
+## Error Handling
+"Add error handling to [function/file]"
+"Implement try-catch blocks for [async operations]"
+"Add input validation to [function]"
+"Create custom error classes for [scenarios]"
+
+## Code Improvement
+"Add type annotations to [file]"
+"Improve readability of [function]"
+"Add missing JSDoc comments to [file]"
+"Convert [callback-based code] to async/await"
+"Modernize [legacy code] to use [current standard]"
+
+## Security
+"Add input sanitization to [endpoint/function]"
+"Implement authentication middleware"
+"Review [file] for security vulnerabilities"
+"Add CSRF protection to [forms/endpoints]"
+
+## Testing
+"Fix failing test in [test file]"
+"Add missing test coverage for [feature]"
+"Mock [external dependency] in tests"
+"Add integration tests for [workflow]"
+
+## Dependencies
+"Update [package] to latest version"
+"Replace [deprecated library] with [alternative]"
+"Remove unused dependencies"
+"Audit dependencies for security issues"
+
+## Debugging
+"Investigate why [feature] is not working"
+"Add logging to trace [issue]"
+"Debug [error message]"
+"Find the cause of [performance issue]"
+
+---
+
+## Example Usage
+
+### Refactoring Example:
+"Refactor the getUserData function in src/services/user.js to:
+1. Use async/await instead of promises
+2. Add proper error handling
+3. Extract validation logic into a separate function
+4. Add TypeScript types
+Follow our rules.md conventions"
+
+### Optimization Example:
+"Optimize the renderList function in src/components/List.jsx:
+- Implement virtual scrolling for large lists
+- Add memoization for expensive calculations
+- Reduce unnecessary re-renders
+Maintain current functionality and test coverage"
+
+### Security Review:
+"Review src/api/auth.js for security issues:
+- Check for SQL injection vulnerabilities
+- Verify password hashing implementation
+- Ensure proper session management
+- Check for XSS vulnerabilities
+Reference our security guidelines in rules.md"
